@@ -1,0 +1,12 @@
+{% extends "base.html" %} 
+{% block content %} 
+<h1>Корзина</h1> 
+<ul> 
+{% for item in items %} 
+<li>{{ item.name }} - {{ item.price }} ₽ <a href="/remove_from_cart/{{ item.id }}
+">Удалить</a></li> 
+{% endfor %} 
+</ul> 
+<p>Итого: {{ total }} ₽</p> 
+<a href="/order">Оформить заказ</a> 
+{% endblock %} 

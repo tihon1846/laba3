@@ -1,0 +1,19 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <title>Доставка еды</title> 
+    <style> 
+        body { font-family: Arial; margin: 0; padding: 20px; } 
+        .nav { background: #333; padding: 10px; } 
+        .nav a { color: white; margin-right: 15px; text-decoration: none; } 
+    </style> 
+</head> 
+<body> 
+    <div class="nav"> 
+        <a href="/">Меню</a> 
+        <a href="/cart">Корзина</a> 
+        <a href="/admin">Админ</a> 
+    </div> 
+    {% block content %}{% endblock %} 
+</body> 
+</html> 

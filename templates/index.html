@@ -1,0 +1,13 @@
+{% extends "base.html" %} 
+{% block content %} 
+<h1>Меню</h1> 
+<div style="display: grid; grid-template-columns: repeat(3,1fr); gap:20px;"> 
+    {% for item in menu %} 
+    <div style="border:1px solid #ccc; padding:10px;"> 
+        <h3>{{ item.name }}</h3> 
+        <p>{{ item.category }} | {{ item.price }} ₽</p> 
+        <a href="/add_to_cart/{{ item.id }}">Добавить</a> 
+    </div> 
+    {% endfor %} 
+</div> 
+{% endblock %}
